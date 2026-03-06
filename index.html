@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senja & Cerita Cafe</title>
+    <style>
+        /* Gaya Dasar */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfaf5;
+            color: #333;
+        }
+
+        header {
+            background-color: #4a3728;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #4a3728;
+            padding-bottom: 10px;
+            text-align: center;
+            color: #4a3728;
+        }
+
+        /* Layout Menu */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .menu-grid { grid-template-columns: 1fr; }
+        }
+
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 150px;
+            background-color: #ddd; /* Placeholder jika foto belum ada */
+            border-radius: 5px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #b37d4e;
+            float: right;
+        }
+
+        /* Info Jam Buka */
+        .info-section {
+            background-color: #4a3728;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Senja & Cerita Cafe</h1>
+        <p>Kopi Nikmat, Suasana Hangat</p>
+    </header>
+
+    <div class="container">
+        
+        <h2>☕ Menu Minuman</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x150" alt="Kopi Susu" class="product-img">
+                <span class="price">18k</span>
+                <strong>Es Kopi Gula Aren</strong>
+                <p style="font-size: 0.85em; color: #666;">Espresso blend dengan susu segar dan gula aren asli.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x150" alt="Matcha" class="product-img">
+                <span class="price">24k</span>
+                <strong>Matcha Latte</strong>
+                <p style="font-size: 0.85em; color: #666;">Teh hijau premium dengan tekstur yang sangat creamy.</p>
+            </div>
+        </div>
+
+        <h2>🍽️ Menu Makanan</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x150" alt="Nasi Goreng" class="product-img">
+                <span class="price">25k</span>
+                <strong>Nasi Goreng Rempah</strong>
+                <p style="font-size: 0.85em; color: #666;">Nasi goreng dengan bumbu rahasia dan telur mata sapi.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x150" alt="Pasta" class="product-img">
+                <span class="price">32k</span>
+                <strong>Pasta Carbonara</strong>
+                <p style="font-size: 0.85em; color: #666;">Pasta creamy dengan taburan keju parmesan dan beef bacon.</p>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>🕒 Jam Operasional</h3>
+            <p>Senin - Jumat: 10:00 - 22:00 WIB</p>
+            <p>Sabtu - Minggu: 09:00 - 23:00 WIB</p>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Senja & Cerita Cafe. Terletak di Hati Kamu.
+    </footer>
+
+</body>
+</html>
